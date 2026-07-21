@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import Image1 from "../assets/DHA Multan Modern Villas.png";
 import Image2 from "../assets/Commercial Plaza Facade Design.jpg";
 import Image3 from "../assets/Minimalist Living Room Interior.jpg";
-import Image4 from "../assets/Luxury Kitchen With Italian Finish.webp";
+import Image4 from "../assets/Luxury Kitchen with Italian Finish.webp";
 
 const projects = [
   {
